@@ -4,6 +4,6 @@ components:
     platform: nodejs
     path: /
     run:
-      port: 8080
-      start: npm start
+      port: 9090
+      start: PORT=8080 npm start
       healthCheckPath: /health
